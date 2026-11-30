@@ -31,11 +31,13 @@ title: Home
       {% assign selected_papers = site.data.publications.papers | where: "selected", "y" %}
       {% for paper in selected_papers %}
         <div class="paper">
-          <p class="title"><b>{{ paper.title }}</b></p>
+          <p class="title"><b>{% if paper.label %}[{{ paper.label }}] {% endif %}{{ paper.title }}</b></p>
           <p>{{ paper.authors }}</p>
-          <p class="venue"><i>{{ paper.venue }}</i></p>
+          {% if paper.venue %}<p class="venue"><i>{{ paper.venue }}</i></p>{% endif %}
            <div class="paper-buttons">
-            {% if paper.paper_pdf %}
+            {% if paper.paper_pdf == "coming_soon" %}
+              <span class="button" style="opacity: 0.5; cursor: default;">Paper (Coming Soon)</span>
+            {% elsif paper.paper_pdf %}
               <a class="button" href="{{ paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
             {% endif %}
 
@@ -71,11 +73,13 @@ title: Home
     <div class="tab-pane" id="papers-all">
       {% for paper in site.data.publications.papers %}
         <div class="paper">
-          <p class="title"><b>{{ paper.title }}</b></p>
+          <p class="title"><b>{% if paper.label %}[{{ paper.label }}] {% endif %}{{ paper.title }}</b></p>
           <p>{{ paper.authors }}</p>
-          <p class="venue"><i>{{ paper.venue }}</i></p>
+          {% if paper.venue %}<p class="venue"><i>{{ paper.venue }}</i></p>{% endif %}
            <div class="paper-buttons">
-            {% if paper.paper_pdf %}
+            {% if paper.paper_pdf == "coming_soon" %}
+              <span class="button" style="opacity: 0.5; cursor: default;">Paper (Coming Soon)</span>
+            {% elsif paper.paper_pdf %}
               <a class="button" href="{{ paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
             {% endif %}
 
