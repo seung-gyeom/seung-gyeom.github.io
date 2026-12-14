@@ -3,7 +3,7 @@ papers:
   label: "P1"
   authors: "<b>Seung-gyeom Kim</b>, Sukmin Yun"
   venue: "Preprint"
-  paper_pdf: "coming_soon"
+  paper_pdf: "https://arxiv.org/abs/2612.18371"
   project_page: "https://hyu-vail.github.io/DUET/"
   selected: y
 
