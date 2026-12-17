@@ -8,9 +8,9 @@ papers:
   selected: y
 
 - title: "RTAQ: Reasoning Termination-Aware Quantization for Mixture-of-Experts Architecture"
-  label: "P2"
+  label: "C4"
   authors: "MinJae Choi, <b>Seung-gyeom Kim</b>, Sukmin Yun, Insu Han"
-  venue: "Preprint"
+  venue: "International Conference on Learning Representations (ICLR), 2027"
   paper_pdf: "https://arxiv.org/abs/2611.37751"
   project_page: "https://minjaechoics.github.io/rtaq-project/"
   selected: y
